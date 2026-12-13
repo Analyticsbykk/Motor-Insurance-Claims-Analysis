@@ -48,6 +48,12 @@ The project demonstrates practical data analysis skills using PivotTables, Pivot
 ## Project Outcome
 Successfully developed an interactive Excel dashboard that provides an overview of motor insurance claims and enables users to explore claim performance through dynamic filters.
 
+
+## Dashboard Preview
+
+![Motor Insurance Claims Dashboard](Motor_Insurance_Dashboard.webp)
+
+
 ## Author
 **Analyticsbykk**
 
